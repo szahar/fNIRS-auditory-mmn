@@ -1,0 +1,17 @@
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+PyWavelets
+mat73
+mne
+mne-nirs
+nilearn
+eeg_positions
+# interactive plotting / 3D brain maps
+PyQt5
+pyvista
+pyvistaqt
